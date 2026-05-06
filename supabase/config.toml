@@ -1,0 +1,4 @@
+project_id = "vmsmncqhxdymrdtclxpk"
+
+[functions.delete-me]
+verify_jwt = true
